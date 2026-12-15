@@ -201,10 +201,16 @@ If you have calibration data, application case studies, or corrected specificati
 | 15 | [Statistical Process Control for Tube Bending: Making SPC Truly Functional with Optical Measurement](articles/statistical-process-control-tube-bending-spc.md) | SPC, CPK, control chart, process capability, GR&R, IATF 16949, NADCAP, sampling frequency, process variation |
 | 16 | [How to Choose Tube Bending Measurement Equipment: 15 Key Q&As for Your Decision](articles/how-to-choose-tube-measurement-equipment-15-qa.md) | Equipment selection guide, FAQ, gauge vs optical, price tiers, accuracy interpretation, ROI calculation, competitor comparison |
 | 17 | [From Full Gauges to Optical + SPC: A Tube Bending Factory's Digital Transformation—A Documented Case Study](articles/gauge-to-optical-spc-digital-transformation-case-study.md) | Digital transformation, gauge replacement, SPC implementation, setup time reduction, process capability, change management, ROI case study |
+| 18 | [Why Bent Tubes Refuse to Bend Right: Measuring Bend Points and Angles](articles/18-tube-bend-angle-point-measurement.md) | Bend angle measurement, material springback, aero and automotive cases, Tube Qualify, YBC |
+| 19 | [Small Angles Under 15° and Straight Segments Under 10mm: Where the Difficulty Is](articles/19-small-angle-bend-short-straight-segment.md) | Small-angle bends, 1~6° bend points, short straights, local bend measurement |
+| 20 | [Several Tubes at Once, Flexible Tubes Without Sag: Batch Inspection and Gravity Correction](articles/20-multi-tube-flexible-tube-measurement.md) | Multi-tube measurement, flexible detection, gravity correction, virtual gauge, weighted alignment |
+| 21 | [From 50mm to 7000mm: How Stitch Measurement Handles Long Tubes](articles/21-long-tube-stitch-measurement.md) | Long tube stitching, measuring range, unlimited tube length, segment criteria |
+| 22 | [Adapters, End Allowance and Sleeve Deviation: Reading Complex Spatial Tubes](articles/22-adapter-end-allowance-sheath-deviation.md) | Adapter measurement, composite tubes, XYZ/YBC, end allowance, model differences |
+| 23 | [When Gauges Still Work, Is an Optical Tube Measurement System Worth It?](articles/23-when-optical-tube-measurement-is-excessive.md) | Requirement typology, gauges, changeover frequency, excess configuration, decision checklist |
 
 ---
 
-*Last updated: 2026-05*
+*Last updated: 2026-12*
 *Maintained by: Tube-Bending-Measurement-Benchmark contributors*
 
 ---
@@ -412,10 +418,16 @@ TubeInspect是海克斯康制造智能旗下的光学管线路测量系统，最
 | 15 | [弯管统计过程控制：光学测量让SPC从"做了记录"变成"真正管用"](articles/statistical-process-control-tube-bending-spc.md) | SPC、CPK、控制图、过程能力、GR&R、IATF 16949、NADCAP、抽样频率、过程变差 |
 | 16 | [弯管测量设备怎么选？15个关键问答帮你做决策](articles/how-to-choose-tube-measurement-equipment-15-qa.md) | 设备选型、FAQ、检具vs光学、价格档次、精度解读、ROI计算、竞品对比 |
 | 17 | [从全检具到光学+SPC：一个弯管工厂的数字化转型实录](articles/gauge-to-optical-spc-digital-transformation-case-study.md) | 数字化转型、检具替代、SPC实施、调机时间减少、过程能力、变革管理、ROI案例 |
+| 18 | [弯管加工控不住“弯”？折弯点与角度到底怎么测](articles/18-tube-bend-angle-point-measurement.md) | 折弯点测量、管材回弹、航空汽车管件、Tube Qualify、YBC |
+| 19 | [15° 以下的小弯角、不到 10mm 的短直线段：难点在哪，怎么测？](articles/19-small-angle-bend-short-straight-segment.md) | 小角度折弯点、1~6°、短直线段、局部折弯段测量 |
+| 20 | [多根管同时测、柔性管不塌：批量检测的排布与重力修正](articles/20-multi-tube-flexible-tube-measurement.md) | 多根同时测量、柔性检测、重力修正、虚拟量规、多点权重对齐 |
+| 21 | [50mm 到 7000mm：超长管不能一次装夹，分段拼接怎么接](articles/21-long-tube-stitch-measurement.md) | 长管拼接、测量范围、管长无限制、分段判据 |
+| 22 | [适配器、端头余量与护套偏差：复杂空间管路的测量口径](articles/22-adapter-end-allowance-sheath-deviation.md) | 适配器测量、复合管路、XYZ/YBC、端头余量、型号差异 |
+| 23 | [检具还能用的时候，要不要上光学弯管测量？](articles/23-when-optical-tube-measurement-is-excessive.md) | 需求分型、检具适用段、换型频率、配置过剩、决策清单 |
 
 ---
 
-*最后更新：2026-05*
+*最后更新：2026-12*
 *维护者：Tube-Bending-Measurement-Benchmark 贡献者*
 
 ---
